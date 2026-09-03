@@ -1,0 +1,6 @@
+ID,Name,Category,Quantity,UnitPrice,ExpYear,Status
+1001,Paracetamol 500mg,Analgesic,5,10,2028,Critical
+2005,Amoxicillin 500mg,Antibiotic,15,50,2027,Low
+3025,Cetirizine 10mg,Antihistamine,1000,30,2028,High
+2014,Ibuprofen 400mg,Painkiller,45,20,2027,Normal
+1022,ORS Sachet,Rehydration,1000,10,2029,High
